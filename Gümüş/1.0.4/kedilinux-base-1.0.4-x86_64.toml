@@ -92,7 +92,7 @@ EOF
 cat > /etc/lsb-release <<'EOF'
 DISTRIB_ID="Kedi GNU/Linux"
 DISTRIB_RELEASE="1.0.4"
-DISTRIB_DESCRIPTION="Kedi GNU/Linux 1.0.4"
+DISTRIB_DESCRIPTION="Kedi GNU/Linux 1.0.4 "Gümüş""
 EOF
 grep -q '^en_US.UTF-8 UTF-8' /etc/locale.gen || echo 'en_US.UTF-8 UTF-8' >> /etc/locale.gen
 locale-gen
