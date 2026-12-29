@@ -1,5 +1,5 @@
 name = "Kedi GNU/Linux"
-version = "1.0.3"
+version = "1.0.4"
 volume_label = "KEDI_LIVE"
 hostname = "kedi"
 live_user = "kedi"
@@ -22,7 +22,7 @@ packages = [
     "pcmciautils", "perl", "perl-Locale-gettext", "piksemel", "pisi", "pisilinux-python", "plyvel",
     "polkit", "popt", "procps", "psmisc", "pycurl", "pypolkit", "python", "python-audit",
     "python-psutil", "python-pyliblzma", "python-six", "python3-piksemel", "readline",
-    "run-parts", "sed", "shadow", "snappy", "spidermonkey", "sqlite", "sysfsutils",
+    "run-parts", "sed", "shadow", "snappy", "spidermonkey", "sqlite", "sysfsutils", "underterm",
     "sysvinit-tools", "tar", "tcp-wrappers", "texinfo", "time", "timezone", "unzip", "urlgrabber",
     "usbutils", "util-linux", "v86d", "which", "wireless-tools", "xz", "zip", "zlib",
     "zstd", "kernel", "mkinitcpio", "grub2", "openrc", "kedi-base", "kedi-keyring", "udev-openrc",
@@ -84,7 +84,7 @@ work_dir = "/build/pisi-iso-creator"
 squashfs_compression = "xz"
 kernel_cmdline = "console=tty0"
 live_initramfs = true
-output_iso = "/build/kedilinux-lxqt-1.0.3-x86_64.iso"
+output_iso = "/build/kedilinux-lxqt-1.0.4-x86_64.iso"
 
 post_install_script = '''
 set -e
@@ -99,8 +99,8 @@ BUG_REPORT_URL="https://github.com/kedilinux/kedilinux/issues"
 EOF
 cat > /etc/lsb-release <<'EOF'
 DISTRIB_ID="Kedi GNU/Linux"
-DISTRIB_RELEASE="1.0.3"
-DISTRIB_DESCRIPTION="Kedi GNU/Linux 1.0.3"
+DISTRIB_RELEASE="1.0.4"
+DISTRIB_DESCRIPTION="Kedi GNU/Linux 1.0.4"
 EOF
 grep -q '^en_US.UTF-8 UTF-8' /etc/locale.gen || echo 'en_US.UTF-8 UTF-8' >> /etc/locale.gen
 locale-gen
