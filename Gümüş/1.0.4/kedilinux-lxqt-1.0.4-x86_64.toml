@@ -22,7 +22,7 @@ packages = [
     "pcmciautils", "perl", "perl-Locale-gettext", "piksemel", "pisi", "pisilinux-python", "plyvel",
     "polkit", "popt", "procps", "psmisc", "pycurl", "pypolkit", "python", "python-audit",
     "python-psutil", "python-pyliblzma", "python-six", "python3-piksemel", "readline",
-    "run-parts", "sed", "shadow", "snappy", "spidermonkey", "sqlite", "sysfsutils", "underterm",
+    "run-parts", "sed", "shadow", "snappy", "spidermonkey", "sqlite", "sysfsutils", "rxvt-unicode",
     "sysvinit-tools", "tar", "tcp-wrappers", "texinfo", "time", "timezone", "unzip", "urlgrabber",
     "usbutils", "util-linux", "v86d", "which", "wireless-tools", "xz", "zip", "zlib",
     "zstd", "kernel", "mkinitcpio", "grub2", "openrc", "kedi-base", "kedi-keyring", "udev-openrc",
