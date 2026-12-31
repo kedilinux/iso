@@ -132,4 +132,4 @@ EOF
 
 [[repositories]]
 name = "kedi"
-url = "https://repo.kedilinux.org/1/pisi-index.xml.xz"
+url = "https://repo2.kedilinux.org/1/pisi-index.xml.xz"
